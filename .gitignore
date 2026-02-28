@@ -1,0 +1,11 @@
+node_modules/
+dist/
+logs/
+*.log
+.env
+.env.*
+!.env.example
+groups/*/db.sqlite
+groups/*/db.sqlite-*
+groups/*/workspace/
+auth/
